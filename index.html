@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodie Express</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER / NAVBAR ===== -->
+    <header>
+      <div class="header-container">
+        <div class="logo">🍽 Foodie Express</div>
+        <div class="location">
+          <span>Deliver to: <strong>Bengaluru, 560076</strong></span>
+        </div>
+        <div class="search-container">
+          <input
+            type="text"
+            placeholder="Search for restaurants, cuisines, or dishes..."
+          />
+        </div>
+        <div class="user-actions">
+          <a href="#cart" class="cart-icon">
+            🛒 <span class="cart-count">3</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+      <h1>Delicious Food Delivery Fast</h1>
+      <p>
+        Order from your favourite restaurants and get fresh food delivered to
+        your doorstep
+      </p>
+      <a href="#categories" class="cta-button">Order Now</a>
+    </section>
+
+    <!-- ===== CATEGORIES SECTION ===== -->
+    <section class="categories" id="categories">
+      <div class="container">
+        <h2 class="section-title">Popular Categories</h2>
+        <div class="categories-grid">
+          <!-- Single Category Template -->
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://media.istockphoto.com/id/1442417585/photo/person-getting-a-piece-of-cheesy-pepperoni-pizza.jpg?s=2048x2048&w=is&k=20&c=5qfqYi5DEhhVjJ-DIYB4MxUq31EmkvyEnNgNLm5LVpY="
+                alt="Pizza"
+              />
+            </div>
+            <h3>Pizza </h3>
+            <span class="price-rating">₹250 | ★4.5</span>
+            <p>Delicious pizzas from top restaurants</p>
+            
+          </div>
+
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://thumbs.dreamstime.com/b/tasty-burger-french-fries-fire-close-up-home-made-flames-137249900.jpg"
+                alt="Burger"
+              />
+            </div>
+            <h3>Burger</h3>
+            <span class="price-rating">₹150 | ★4.3</span>
+            <p>Delicious burgers from top restaurants</p>
+          </div>
+
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://t4.ftcdn.net/jpg/09/12/10/25/360_F_912102578_dpR2r8IstjbBzQWgn2dAegf6SE2gDPNT.jpg"
+                alt="Biryani"
+              />
+            </div>
+            <h3>Biryani</h3>
+            <span class="price-rating">₹300 | ★4.7</span>
+            <p>Delicious Biryani from top restaurants</p>
+          </div>
+
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://t4.ftcdn.net/jpg/05/17/27/83/360_F_517278381_npC0cMTTo14wDSQMHtbM5qI1BN0jhEpB.jpg"
+                alt="KFC"
+              />
+            </div>
+            <h3>KFC</h3>
+            <span class="price-rating">₹350 | ★4.6</span>
+            <p>Spicy KFC specialties</p>
+          </div>
+
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80"
+                alt="Sushi"
+              />
+            </div>
+            <h3>Sushi</h3>
+            <span class="price-rating">₹400 | ★4.8</span>
+            <p>Fresh sushi rolls and sashimi</p>
+          </div>
+
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://www.indianhealthyrecipes.com/wp-content/uploads/2023/05/red-sauce-pasta-recipe.jpg"
+                alt="Pasta"
+              />
+            </div>
+            <h3>Pasta</h3>
+            <span class="price-rating">₹280 | ★4.4</span>
+            <p>Italian pastas from top chefs</p>
+          </div>
+
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://chopnotch.com/wp-content/uploads/2020/11/Panna-Cotta-1.jpg"
+                alt="Dessert"
+              />
+            </div>
+            <h3>Dessert</h3>
+            <span class="price-rating">₹180 | ★4.6</span>
+            <p>Sweet treats and cakes</p>
+          </div>
+
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://recipesblob.oetker.in/assets/01b9310b57e640e293a88ff3a5df5332/1272x764/garden-veg-salad.jpg"
+                alt="Salad"
+              />
+            </div>
+            <h3>Salad</h3>
+            <span class="price-rating">₹120 | ★4.2</span>
+            <p>Healthy and fresh salads</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESTAURANTS SECTION ===== -->
+    <section class="restaurants" id="restaurants">
+      <div class="container">
+        <h2 class="section-title">Top Restaurants Near You</h2>
+        <div class="restaurants-grid">
+          <!-- Single Restaurant Card -->
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80"
+                alt="Restaurant 1"
+              />
+            </div>
+            <h3>La Pizzeria</h3>
+            <span class="price-rating"> ★4.5</span>
+            <p>La Pizzeria – Authentic Italian pizzas, baked to perfection with fresh ingredients and classic flavors</p>
+          </div>
+
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://www.shutterstock.com/image-photo/vienna-austria-february-25-2024-600nw-2436244021.jpg"
+                alt="Restaurant 2"
+              />
+            </div>
+            <h3>Burger Hub</h3>
+            <span class="price-rating"> ★4.3</span>
+            <p>Burger Hub – Juicy, gourmet burgers served fresh for the ultimate burger experience</p>
+          </div>
+
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://b.zmtcdn.com/data/pictures/2/21854732/874b534917a74c00e7b2dda4a14fcc54_featured_v2.jpg"
+                alt="Restaurant 3"
+              />
+            </div>
+            <h3>Royal Biryani</h3>
+            <span class="price-rating"> ★4.7</span>
+            <p>Royal Biryani – Indulge in aromatic, flavorful biryanis fit for royalty</p>
+          </div>
+
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://b-cdn.springnest.com/media/img/15n/dscf93783eb82d1.jpg?aspect_ratio=600%3A400&width=600"
+                alt="Restaurant 4"
+              />
+            </div>
+            <h3>Ocean’s Delight</h3>
+            <span class="price-rating"> ★4.8</span>
+            <p>Ocean Delight Restaurant – Serving fresh, flavorful seafood in a relaxing, coastal-inspired ambiance</p>
+          </div>
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/8c/29/f6/sushi-world-restaurant.jpg?w=900&h=500&s=1"
+                alt="Restaurant 4"
+              />
+            </div>
+            <h3>Sushi World</h3>
+            <span class="price-rating"> ★4.8</span>
+            <p>Sushi World – Fresh, artfully crafted sushi that brings the authentic taste of Japan to your table</p>
+        </div>
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://restaurantindia.s3.ap-south-1.amazonaws.com/s3fs-public/content12879.jpg"
+                alt="Restaurant 4"
+              />
+            </div>
+            <h3>Flavorsome Feast</h3>
+            <span class="price-rating"> ★4.8</span>
+            <p>Flavorsome Feast – A culinary journey of bold, vibrant flavors crafted to delight every palate</p>
+      </div>
+        <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://lapizza.es/wp-content/uploads/2023/06/La-Pizza-Espacio-general.jpg"
+                alt="Restaurant 4"
+              />
+            </div>
+            <h3>La Pizzeria</h3>
+            <span class="price-rating"> ★4.8</span>
+            <p>La Pizzeria – Authentic Italian pizzas baked to perfection, bringing a slice of Italy to your table</p>
+        </div>
+         <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://b.zmtcdn.com/data/pictures/1/2100541/6dd0a48aae7bfff7cf207a6c37d26be5.jpeg?fit=around|750:500&crop=750:500;*,*"
+                alt="Restaurant 4"
+              />
+            </div>
+            <h3>The Spice Route</h3>
+            <span class="price-rating"> ★4.8</span>
+            <p>The Spice Route – A flavorful journey through the world’s finest spices and exotic cuisines</p>
+    </section>
+
+    <!-- ===== DESSERTS ===== -->
+    <section class="desserts" id="desserts">
+      <div class="container">
+        <h2 class="section-title">Delicious Desserts</h2>
+        <div class="desserts-grid">
+          <div class="dessert-card">
+            <img
+              src="https://www.jocooks.com/wp-content/uploads/2018/11/cheesecake-1-22-500x500.jpg"
+              alt="Cheesecake"
+            />
+            <h3>Cheese Cake</h3>
+            <span class="price-rating">₹120 | ★4.2</span>
+          </div>
+
+          <div class="dessert-card">
+            <img
+              src="https://www.foodandwine.com/thmb/tv2g-SSCqiudF3DQG9vFws-XoLw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Midsummer-Fruit-Tart-FT-RECIPE0323-ecdf75637af04b79941713f278b7a6f9.jpg"
+              alt="Fruit Tart"
+            />
+            <h3>Fruit Tart</h3>
+            <span class="price-rating">₹100 | ★4.2</span>
+          </div>
+          <div class="dessert-card">
+            <img
+              src="https://www.splashoftaste.com/wp-content/uploads/2024/03/Chocolate-cake-40.jpg"
+              alt="Fruit Tart"
+            />
+            <h3>Chocolate Cake</h3>
+            <span class="price-rating">₹150 | ★4.2</span>
+          </div>
+          <div class="dessert-card">
+            <img
+              src="https://sinfullyspicy.com/wp-content/uploads/2022/05/1-4.jpg"
+              alt="Fruit Tart"
+            />
+            <h3>Kulfi</h3>
+            <span class="price-rating">₹99 | ★4.2</span>
+          </div>
+          <div class="dessert-card">
+            <img
+              src="https://bluebowlrecipes.com/wp-content/uploads/2024/09/apple-pie-cinnamon-rolls-8729.jpg"
+              alt="Fruit Tart"
+            />
+            <h3>Cinnamon Rolls</h3>
+            <span class="price-rating">₹149 | ★4.2</span>
+          </div>
+          <div class="dessert-card">
+            <img
+              src="https://masalaandchai.com/wp-content/uploads/2021/11/Gulab-Jamun-with-Syrup-Pour.jpg"
+              alt="Fruit Tart"
+            />
+            <h3>Gulab Jamun</h3>
+            <span class="price-rating">₹100 | ★4.2</span>
+          </div>
+          <div class="dessert-card">
+            <img
+              src="https://www.countrysidecravings.com/wp-content/uploads/2019/11/Chocolate-Truffles-image-500x500.jpg"
+              alt="Fruit Tart"
+            />
+            <h3>Chocolate Truffles</h3>
+            <span class="price-rating">₹199 | ★4.2</span>
+          </div>
+          <div class="dessert-card">
+            <img
+              src="https://www.unicornsinthekitchen.com/wp-content/uploads/2022/12/baklava-sq-1.jpg"
+              alt="Fruit Tart"
+            />
+            <h3>Baklava</h3>
+            <span class="price-rating">₹100 | ★4.2</span>
+          </div>
+
+          <!-- More desserts -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SPECIAL OFFERS ===== -->
+    <section class="offers" id="offers">
+      <div class="container">
+        <h2 class="section-title">Special Offers</h2>
+        <div class="offers-grid">
+          <div class="offer-card">
+            <img
+              src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/special-pizza-template-design-8dc5694c01aa1dacf4975c7c25f50f52_screen.jpg?ts=1679559979"
+              alt="Pizza Offer"
+            />
+            <h3>Pizza</h3>
+            <span class="price-rating">₹99 | ★4.2</span>
+          </div>
+
+          <div class="offer-card">
+            <img
+              src="https://cdn.create.vista.com/downloads/35bf4216-d74e-4189-b021-6872296da4fb_640.jpeg"
+              alt="Burger Offer"
+            />
+            <h3>Burger</h3>
+            <span class="price-rating">₹49 | ★4.2</span>
+          </div>
+          <div class="offer-card">
+            <img
+              src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/chicken-biryani-special-sale-design-template-4223c642f16eacd198396f4fcf2fe0d1_screen.jpg?ts=1758694531"
+              alt="Burger Offer"
+            />
+            <h3>Biryani</h3>
+            <span class="price-rating">₹149 | ★4.2</span>
+          </div>
+          <div class="offer-card">
+            <img
+              src="https://img.freepik.com/premium-psd/special-chocolate-cake-social-media-banner-post-design-template_619264-232.jpg"
+              alt="Burger Offer"
+            />
+            <h3>Chocolate Cake</h3>
+            <span class="price-rating">₹99 | ★4.2</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#categories">Menu</a></li>
+            <li><a href="#desserts">Desserts</a></li>
+            <li><a href="#restaurants">Restaurants</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Support</h3>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact Info</h3>
+          <ul>
+            <li>📞 +91 98765 43210</li>
+            <li>✉ contact@foodieapp.com</li>
+            <li>📍 BTM Layout, Bengaluru, Karnataka</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Foodie Rover. All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
